@@ -1,0 +1,16 @@
+# App del Innovation Hub (ComunidadFeliz)
+
+> Aplicacion interna de ComunidadFeliz creada desde el Innovation Hub. La documentacion comprensiva para LLMs vive en docs/llm-wiki/. Actualiza el titulo y esta descripcion con los de tu proyecto.
+
+## Documentacion
+- [LLM Wiki (indice)](docs/llm-wiki/README.md): documentacion comprensiva del proyecto
+- [Overview](docs/llm-wiki/overview.md): que hace y para quien
+- [Arquitectura](docs/llm-wiki/architecture.md): componentes y flujos
+- [Modelo de datos](docs/llm-wiki/data-model.md): tablas, relaciones, RLS
+- [Endpoints](docs/llm-wiki/endpoints.md): API y rutas
+- [Auth y seguridad](docs/llm-wiki/auth-and-security.md)
+- [Deploy y entorno](docs/llm-wiki/deploy-and-env.md)
+- [Decisiones](docs/llm-wiki/decisions.md): ADR liviano
+
+## Instrucciones para agentes
+- [CLAUDE.md](CLAUDE.md): reglas y convenciones del proyecto

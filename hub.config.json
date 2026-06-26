@@ -1,0 +1,51 @@
+{
+  "name": "Asistente Cotizador CDA",
+  "description": "Genera cotizaciones de control de acceso a partir de instrucciones de audio",
+  "type": "frontend",
+  "capabilities": ["frontend", "api"],
+  "visibility": "public",
+  "owner": "juan.rivero@comunidadfeliz.cl",
+  "publicAuth": false,
+  "project_info": {
+    "summary": "Genera cotizaciones de control de acceso a partir de instrucciones de voz usando Gemini AI",
+    "problem": "El proceso de cotización de CDA requería ingresar datos manualmente; el audio acelera la captura",
+    "what_it_does": "El usuario graba una instrucción de voz con los datos del cliente y productos, la IA extrae los datos, se revisa en formulario y se descarga como PDF",
+    "target_users": ["Equipo Ventas Control de Acceso"],
+    "key_features": [
+      "Grabación de audio en el navegador",
+      "Extracción de datos con Gemini 2.0",
+      "Catálogo de productos de CDA",
+      "PDF descargable con diseño CF",
+      "Historial de cotizaciones"
+    ],
+    "architecture": "Next.js 15 + Supabase + Gemini 2.0 Flash + @react-pdf/renderer",
+    "dependencies": ["Supabase", "Gemini API (via HUB_GOOGLE_SA_CREDENTIALS)"],
+    "status": "active",
+    "tags": ["cotizaciones", "control-acceso", "audio", "ia", "pdf"]
+  },
+  "supabase": {
+    "rls_enabled": true,
+    "migration": "migrations/001_initial.sql",
+    "storage": "migrations/storage.json",
+    "schema": "asistente_cotizador_cda"
+  },
+  "endpoints": {
+    "health": "/api/health",
+    "metrics_menu": "/api/metrics/menu",
+    "metrics": "/api/metrics"
+  },
+  "env_required": [],
+  "sidebar_nav": [
+    {
+      "label": "Cotizaciones",
+      "path": "/dashboard",
+      "icon": "document"
+    },
+    {
+      "label": "Nueva cotización",
+      "path": "/dashboard/nueva",
+      "icon": "microphone"
+    }
+  ],
+  "area": "Control de Acceso"
+}
